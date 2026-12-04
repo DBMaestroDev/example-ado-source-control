@@ -12,6 +12,9 @@ BEGIN
     IF p_monthly < 0 THEN
         RAISE EXCEPTION 'monthly salary cannot be negative: %', p_monthly;
     END IF;
+    IF p_months > 12 THEN  -- DEMO-105 (Ana): at most one year
+        RAISE EXCEPTION 'months cannot exceed 12: %', p_months;
+    END IF;
     IF p_months <= 0 THEN
         RAISE EXCEPTION 'months must be positive: %', p_months;
     END IF;
