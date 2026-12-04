@@ -1,0 +1,141 @@
+{
+  "Column": [
+    {
+      "attcacheoff": -1,
+      "attcollation": "default",
+      "attcompression": "\u0000",
+      "attdefault": null,
+      "attfdwoptions": null,
+      "attgenerated": "\u0000",
+      "attidentity": "\u0000",
+      "attislocal": true,
+      "attlen": -1,
+      "attmissingval": null,
+      "attname": "country_code",
+      "attndims": 0,
+      "attnotnull": true,
+      "attnum": 1,
+      "attoptions": null,
+      "attstorage": "x",
+      "atttypid": "character",
+      "atttypmod": 6,
+      "kind": "r",
+      "name": "ref_country",
+      "schema": "public"
+    },
+    {
+      "attcacheoff": -1,
+      "attcollation": "default",
+      "attcompression": "\u0000",
+      "attdefault": null,
+      "attfdwoptions": null,
+      "attgenerated": "\u0000",
+      "attidentity": "\u0000",
+      "attislocal": true,
+      "attlen": -1,
+      "attmissingval": null,
+      "attname": "country_name",
+      "attndims": 0,
+      "attnotnull": true,
+      "attnum": 2,
+      "attoptions": null,
+      "attstorage": "x",
+      "atttypid": "character varying",
+      "atttypmod": 104,
+      "kind": "r",
+      "name": "ref_country",
+      "schema": "public"
+    },
+    {
+      "attcacheoff": -1,
+      "attcollation": null,
+      "attcompression": "\u0000",
+      "attdefault": "true",
+      "attfdwoptions": null,
+      "attgenerated": "\u0000",
+      "attidentity": "\u0000",
+      "attislocal": true,
+      "attlen": 1,
+      "attmissingval": null,
+      "attname": "is_active",
+      "attndims": 0,
+      "attnotnull": true,
+      "attnum": 3,
+      "attoptions": null,
+      "attstorage": "p",
+      "atttypid": "boolean",
+      "atttypmod": -1,
+      "kind": "r",
+      "name": "ref_country",
+      "schema": "public"
+    }
+  ],
+  "Constraints": [
+    {
+      "check_expr": null,
+      "Columns": [
+        {
+          "attname": "country_code",
+          "conkey": [
+            1
+          ],
+          "conname": "ref_country_pkey",
+          "conrelname": "ref_country",
+          "schema": "public"
+        }
+      ],
+      "conbin": null,
+      "condeferrable": false,
+      "condeferred": false,
+      "conexclop": null,
+      "confdeltype": " ",
+      "conffeqop": [],
+      "confkey": null,
+      "confmatchtype": " ",
+      "confrelid": "-",
+      "confupdtype": " ",
+      "conindid": "ref_country_pkey",
+      "coninhcount": 0,
+      "conislocal": true,
+      "conkey": [
+        1
+      ],
+      "conname": "ref_country_pkey",
+      "connoinherit": true,
+      "conpfeqop": [],
+      "conppeqop": [],
+      "conrelname": "ref_country",
+      "contype": "p",
+      "contypid": "-",
+      "convalidated": true,
+      "kind": "r",
+      "name": "ref_country",
+      "ref_columns": [],
+      "ref_schema": null,
+      "schema": "public"
+    }
+  ],
+  "General": [
+    {
+      "access_method": "heap",
+      "cluster_index": null,
+      "column_order": "country_code,country_name,is_active",
+      "force_rls": false,
+      "kind": "r",
+      "name": "ref_country",
+      "of_type": null,
+      "owner": "postgres",
+      "persistence": "LOGGED",
+      "reloptions": null,
+      "relreplident": "d",
+      "replica_index": null,
+      "row_level_security": false,
+      "schema": "public",
+      "tablespace": null
+    }
+  ],
+  "Indexes": [],
+  "Inherites": [],
+  "Rewrite": [],
+  "Triggers": []
+}
