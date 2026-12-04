@@ -14,6 +14,6 @@ BEGIN
     IF v_prefix = '' THEN
         v_prefix := 'GEN';
     END IF;
-    RETURN v_prefix || '-' || lpad(p_employee_id::text, 5, '0');
+    RETURN v_prefix || '/' || lpad(p_employee_id::text, 5, '0');  -- DEMO-202 (Ben): '/' separator
 END;
 $function$;
