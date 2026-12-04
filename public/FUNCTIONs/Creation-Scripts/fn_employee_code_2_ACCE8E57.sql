@@ -14,6 +14,7 @@ BEGIN
     IF v_prefix = '' THEN
         v_prefix := 'GEN';
     END IF;
+
     RETURN v_prefix || '-' || lpad(p_employee_id::text, 6, '0');  -- DEMO-102 (Ana): 6 digits
 END;
 $function$;
