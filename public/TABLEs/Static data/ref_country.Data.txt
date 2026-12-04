@@ -1,0 +1,6 @@
+﻿country_code,country_name,is_active,hash
+DE,Germany,True,945aa84e18e3fe4ed930ec995fec9511
+FR,France,True,4d924e530c7e17fbab60dddbef760af9
+GB,United Kingdom,False,2f9e858e163cfee2ab43f02b6a94bc88
+IL,Israel,True,f380826787b73fb87b3af28c045c69a3
+TR,Turkey,True,48ebdfc99041eddc9a71032d3749a45b
