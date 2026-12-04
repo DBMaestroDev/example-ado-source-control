@@ -15,6 +15,6 @@ BEGIN
     IF p_months <= 0 THEN
         RAISE EXCEPTION 'months must be positive: %', p_months;
     END IF;
-    RETURN round(p_monthly * p_months, 2);
+    RETURN round(p_monthly * p_months, 0);  -- DEMO-104 (Ana): whole currency units
 END;
 $function$;
