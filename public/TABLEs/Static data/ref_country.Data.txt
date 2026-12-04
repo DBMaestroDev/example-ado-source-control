@@ -3,4 +3,5 @@ DE,Germany,True,945aa84e18e3fe4ed930ec995fec9511
 ES,Spain,True,67fd9a3f8d667ec032264230ada8ce72
 FR,France,True,4d924e530c7e17fbab60dddbef760af9
 IL,Israel,True,f380826787b73fb87b3af28c045c69a3
+IT,Italy,True,fe0aaa8d296dc8d880cf6f3c5861d33f
 TR,Türkiye,True,3ac3ca45f2332855a8d211d27bebaf31
