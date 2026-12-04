@@ -1,4 +1,5 @@
 ﻿status_id,status_name,sort_order,hash
 1,New,10,fe07f540a0d2c4f08b454156d96a807b
-2,In Progress,20,b817dbde48aa70a8b8de34918f965770
+2,In Progress,25,75d5fceba3c2790ff23d911372583a48
 3,Closed,30,e5b5f7b8a73e4fec361017734a5e04b7
+4,Cancelled,40,18ea357b5379b528da4e48bbee1ac9ae
