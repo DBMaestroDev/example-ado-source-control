@@ -3,6 +3,6 @@ CREATE OR REPLACE FUNCTION public.fn_full_name(p_first text, p_last text)
  LANGUAGE sql
  IMMUTABLE
 AS $function$
--- R6-C change
-    SELECT btrim(concat_ws(' ', nullif(btrim(p_first), ''), nullif(btrim(p_last), '')));
+-- DEMO-201 (Ben): names in upper case for the payroll export
+    SELECT upper(btrim(concat_ws(' ', nullif(btrim(p_first), ''), nullif(btrim(p_last), ''))));
 $function$;
