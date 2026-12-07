@@ -7,7 +7,7 @@
 # requires a self-triggered pipeline's YAML to live in the same repo whose
 # pushes trigger it, so this file has to exist here even though all its real
 # logic lives in exactly one place:
-# azure-devops/templates/state-based-workflow.yml in the example-ado-pipelines
+# azure-devops/templates/state-based-workflow.template.yml in the example-ado-pipelines
 # repo, `extends:`-ed below.
 #
 # See the template for the full Build -> Review Package -> Pre-Upgrade ->
@@ -37,7 +37,7 @@ resources:
       ref: refs/heads/main
 
 extends:
-  template: azure-devops/templates/state-based-workflow.yml@adoPipelines
+  template: azure-devops/templates/state-based-workflow.template.yml@adoPipelines
   parameters:
     dBmaestroProjectName: 'Example-ADO'
     runnerPool: 'dbmaestro-windows'
