@@ -9,6 +9,7 @@ DECLARE
     v_hedef_prim          numeric;
     v_tko_kom_oran        numeric;
     v_max_hareket_id      numeric;
+    v_test_conflict_top   numeric;  -- incoming change, same place as the release branch
 BEGIN
     IF p_monthly IS NULL THEN
         RETURN NULL;
@@ -20,5 +21,6 @@ BEGIN
         RAISE EXCEPTION 'months must be positive: %', p_months;
     END IF;
     RETURN round(p_monthly * p_months, 2);
+    -- incoming comment at the end: second conflict
 END;
 $function$;
